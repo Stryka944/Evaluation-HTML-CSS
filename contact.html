@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/img/logo.jpeg" />
+    <title>Contact — WebCraft Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <h1 class="logo">⚒️ WebCraft <span>Solutions</span></h1>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <h2 style="margin: 2rem 0;">Contactez-nous</h2>
+    <form id="contact-form" novalidate>
+        <label for="name">Nom *</label>
+        <input type="text" id="name" required>
+        <small id="name-error" class="error"></small>
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" required>
+        <small id="email-error" class="error"></small>
+
+        <label for="message">Message *</label>
+        <textarea id="message" required></textarea>
+        <small id="message-error" class="error"></small>
+
+        <button type="submit" class="btn">Envoyer</button>
+        <p id="form-status" class="message" hidden></p>
+    </form>
+</main>
+
+<footer class="footer">
+    <p>&copy; <span id="year"></span> WebCraft Solutions</p>
+    <ul class="social">
+        <li><a href="#" target="_blank">LinkedIn</a></li>
+        <li><a href="#" target="_blank">Twitter</a></li>
+        <li><a href="#" target="_blank">Instagram</a></li>
+    </ul>
+</footer>
+
+
+<script src="script.js" type="module"></script>
+</body>
+</html>

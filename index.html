@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="assets/img/logo.jpeg" />
+    <title>WebCraft Solutions — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <h1 class="logo">⚒️ WebCraft <span>Solutions</span></h1>
+        <nav>
+            <ul class="nav">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <h2>Des interfaces modernes, rapides et accessibles</h2>
+            <p>Découvrez nos projets réalisés en HTML, CSS et JavaScript.</p>
+        </div>
+    </section>
+
+    <section class="portfolio container">
+        <h2>Nos projets</h2>
+        <div class="filters">
+            <button class="btn filter-btn active" data-tech="__ALL__">Tous</button>
+        </div>
+        <div id="loader" class="loader" hidden>
+            <div class="spinner"></div> Chargement des projets...
+        </div>
+        <p id="error" class="error" hidden></p>
+        <p id="empty" class="message" hidden>Aucun projet trouvé.</p>
+        <div id="grid" class="grid"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; <span id="year"></span> WebCraft Solutions</p>
+    <ul class="social">
+        <li><a href="#" target="_blank">LinkedIn</a></li>
+        <li><a href="#" target="_blank">Twitter</a></li>
+        <li><a href="#" target="_blank">Instagram</a></li>
+    </ul>
+</footer>
+
+<div id="modal" class="modal" hidden>
+    <div class="modal__overlay" data-close="true"></div>
+    <div class="modal__box">
+        <button class="modal__close" data-close="true">&times;</button>
+        <div id="modal-content"></div>
+    </div>
+</div>
+
+<script src="script.js" type="module"></script>
+</body>
+</html>
